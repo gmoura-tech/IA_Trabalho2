@@ -10,6 +10,7 @@ scikit-learn, matplotlib e seaborn.
 from pathlib import Path
 import json
 import matplotlib.pyplot as plt
+import seaborn as sns
 import numpy as np
 import pandas as pd
 from sklearn.metrics import (
