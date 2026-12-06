@@ -1,0 +1,28 @@
+[
+  {
+    "modelo": "MLP Baseline",
+    "params_treinaveis": 13500648,
+    "tempo_treino_s": 1147.06,
+    "melhor_epoca_val": 15,
+    "best_val_loss": 0.438184,
+    "test_loss": 0.424841,
+    "test_acc": 0.913966,
+    "test_f1_macro": 0.909331,
+    "test_f1_weighted": 0.915396,
+    "test_precision_macro": 0.931704,
+    "test_recall_macro": 0.907195
+  },
+  {
+    "modelo": "CNN (From Scratch)",
+    "params_treinaveis": 4802312,
+    "tempo_treino_s": 1554.76,
+    "melhor_epoca_val": 10,
+    "best_val_loss": 0.12638,
+    "test_loss": 0.127372,
+    "test_acc": 0.978021,
+    "test_f1_macro": 0.975001,
+    "test_f1_weighted": 0.97767,
+    "test_precision_macro": 0.980223,
+    "test_recall_macro": 0.974579
+  }
+]

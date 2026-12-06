@@ -1,0 +1,23 @@
+{
+  "model": "mlp_baseline",
+  "device": "cpu",
+  "img_size": 64,
+  "input_dim": 12288,
+  "hidden_dims": [
+    1024,
+    512,
+    256
+  ],
+  "dropout": 0.3,
+  "batch_size": 64,
+  "epochs": 15,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "trainable_params": 13500648,
+  "training_time_sec": 1147.06,
+  "best_val_loss": 0.438184,
+  "test_loss": 0.424841,
+  "test_acc": 0.913966,
+  "test_f1_macro": 0.909331,
+  "checkpoint_path": "checkpoints/mlp_baseline_best.pt"
+}

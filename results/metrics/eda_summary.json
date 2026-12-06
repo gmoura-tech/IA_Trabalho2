@@ -1,0 +1,19 @@
+{
+  "total_images": 53078,
+  "num_classes": 1000,
+  "min_images_per_class": 12,
+  "max_images_per_class": 80,
+  "mean_images_per_class": 53.08,
+  "median_images_per_class": 40.0,
+  "channels_distribution": {
+    "4": 53078
+  },
+  "width_min_max": [
+    128,
+    128
+  ],
+  "height_min_max": [
+    128,
+    128
+  ]
+}
